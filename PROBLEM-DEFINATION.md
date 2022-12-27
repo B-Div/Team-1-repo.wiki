@@ -10,10 +10,10 @@ _1.PROBLEM DEFINATION_
 |-----|-----------|---------|-----------|----------|-----------|
 |1 | Hi sir, how may I   help you? | I want a sticker   labelling machine | Yes |   |  
 |2 | What is the size do   you want of the machine?| It should be   2*2*2 |   |   | Yes
-|3 | It should be  automatic or manual? | It would be better if   semiautomatic | Yes  |  |  
+|3 | It should be  automatic or manual? | It would be better if   semiautomatic | Yes |  |  
 |4 | What is the budget of   that machine? | It should be below   Rs.3000/- |   |   | Yes
 |5 | It should run on   electricity or battery? | Both Electricity and   battery. | Yes |   |  
-|6 |What should be the size of the bottle used? |One-liter Bisleri bottle |||Yes|
+|6 |What should be the size of the bottle used? |One liter Bisleri bottle |||Yes|
 |7 | How many stickers   should the machine label per minute? | At least 3 it should   label |   | Yes |  
 |8 | What is the size of   the sticker should the machine print on the Bottle? | It should be   150mm*50mm |   |   | Yes
 |9 | Machine should be portable or fixed? | It would better, If portable | Yes |   |  
@@ -34,7 +34,7 @@ _Step 1: Prepare a list of design objectives_
 |4. | No of bottle to be labeled | The machine should labele two bottles per minute|
 |5. | Materials to be used | Materials used to build, must be non toxic and light weight|
 
-# 1.3 1.3 Identifying Client's Objectives
+# 1.3  Identifying Client's Objectives
 
 _Step 1: Prepare a list of design objectives_
 
