@@ -1,5 +1,4 @@
-# 3]CONCEPT SELETION
-## TASK 1-ASSIGN WEIGHTS OF THE OBJECTIVES
+# TASK 1-ASSIGN WEIGHTS OF THE OBJECTIVES
 |objectives |weights|
 |-----------|-------|
 |Safety|7|
