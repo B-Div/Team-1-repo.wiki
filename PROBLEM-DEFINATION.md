@@ -24,7 +24,7 @@ _1.PROBLEM DEFINATION_
 
 _Step 1: Prepare a list of design objectives_
 
-              Table 2: Observation from a literature survey
+                     Table 2: Observation from a literature survey
 
 |Sl.No | Observation from Surveys | Requirements
 |------|--------------------------|-------------|
@@ -34,8 +34,12 @@ _Step 1: Prepare a list of design objectives_
 |4. | No of bottle to be labeled | The machine should labele two bottles per minute|
 |5. | Materials to be used | Materials used to build, must be non toxic and light weight|
 
+# 1.3 1.3 Identifying Client's Objectives
 
-      Table 4: Identified Constraints
+_Step 1: Prepare a list of design objectives_
+
+
+                    Table 3: Identified Objectives
 
 Sl.No | Objectives
 -- | --
@@ -43,4 +47,9 @@ Sl.No | Objectives
 02 | Machine should be portable.
 03 | Machine should be hygienic.
 04 | Machine should be User-friendly.
+
+# Problem definition version 1.1 :-
+
+Design a semi-automatic bottle capping machine, which is able to do accurate and 
+hygienic capping process, it should be portable and user-friendly
 
