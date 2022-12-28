@@ -1,4 +1,4 @@
-# TASK 1-ASSIGN WEIGHTS OF THE OBJECTIVES
+                     Table 1: ASSIGN WEIGHTS OF THE OBJECTIVES TASK 
 |objectives |weights|
 |-----------|-------|
 |Safety|7|
@@ -31,7 +31,7 @@
 |score(+)| |5|10| |12|
 |score(-)| |11|10| |10|
 |total| |-6|0| |2|
-# TASK-3:JUSTIFICATION FOR THE SCORE GIVEN
+                 Table 1: JUSTIFICATION FOR THE SCORE GIVEN    
 |DESIGN NO.|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR THE SCORE|
 |----------|---------|---------------|---------------------------|
 |DESIGN 1|Safety| | |
