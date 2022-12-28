@@ -16,6 +16,8 @@
 
 ## CONCEPT DESIGN 3:
 
+![](https://github.com/B-Div/Team-1-repo/blob/main/Screenshot_20221228_211956.png)
+
 ## CONCEPT DESIGN 4:
 # TASK-2:WRITE PUGH CHART FOR THE 4 ALTERNATIVE 
 # DESIGNS SHOWN IN FIGURES# 
