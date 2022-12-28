@@ -8,7 +8,11 @@
 |cost|2|
 ## CONCEPT DESIGN 1:
 
+![](https://github.com/B-Div/Team-1-repo/blob/main/Screenshot_20221228_211248.png)
+
 ## CONCEPT DESIGN 2:
+
+![](https://github.com/B-Div/Team-1-repo/blob/main/Screenshot_20221228_211238.png)
 
 ## CONCEPT DESIGN 3:
 
