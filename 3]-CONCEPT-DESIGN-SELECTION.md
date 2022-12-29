@@ -19,6 +19,10 @@
 ![](https://github.com/B-Div/Team-1-repo/blob/main/Screenshot_20221228_211956.png)
 
 ## CONCEPT DESIGN 4:
+
+![Screenshot_20221229_121723](https://user-images.githubusercontent.com/120178488/209914526-d0c681a2-86c2-459b-a057-ad0591e3e561.png)
+
+
 # TASK-2:WRITE PUGH CHART FOR THE 4 ALTERNATIVE 
 # DESIGNS SHOWN IN FIGURES# 
 |DESIGN OBJECTIVES|WEIGHTS|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
@@ -55,3 +59,5 @@
 | |use of standard parts| | |
 | |cost| | |
 # FINALIZED CONCEPT DESIGN NO:
+
+![](https://github.com/B-Div/Team-1-repo/blob/main/Screenshot_20221228_211248.png)
