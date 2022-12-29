@@ -39,24 +39,24 @@
                  Table 1: JUSTIFICATION FOR THE SCORE GIVEN    
 |DESIGN NO.|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR THE SCORE|
 |----------|---------|---------------|---------------------------|
-|DESIGN 1|Safety| | |
-| |ease of use| | |
-| |probability| | |
-| |use of standard parts| | |
+|DESIGN 1|Safety| |less safty |
+| |ease of use| |manual work needed |
+| |Space| |occupies less space |
+| |use of standard parts| |lowquality parts|
 | |cost| | |
 |DESIGN 2|Safety| | |
 | |ease of use| | |
-| |probability| | |
+| |Space| | |
 | |use of standard parts| | |
 | |cost| | |
-|DESIGN 3|Safety| | |
-| |ease of use| | |
-| |probability| | |
-| |use of standard parts| | |
-| |cost| | |
+|DESIGN 3|Safety| |very safety|
+| |ease of use| |human work is less|
+| |Space| | occupies more space|
+| |use of standard parts||qualityparts|
+| |cost| |exceeds budget|
 |DESIGN 4|Safety| | |
 | |ease of use| | |
-| |probability| | |
+| |Space| | |
 | |use of standard parts| | |
 | |cost| | |
 # FINALIZED CONCEPT DESIGN NO:
