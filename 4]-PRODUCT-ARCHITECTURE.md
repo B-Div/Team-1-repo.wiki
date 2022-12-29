@@ -7,33 +7,33 @@
 
 
 
-|Subsystem 1|Subsystem 2|Subsystem 3|Subsytem 4|
+|Subsystem 1|Subsystem 1|Subsystem 2|Subsytem 3|
 |-----------|-----------|-----------|-----------|
-|Spatial|Yes|Yes||
-|Data||||
-|Material||||
+|Spatial|Yes|Yes|NO|
+|Data|YES|NO|NO|
+|Material|NO|NO|NO|
 
 
 
 |Subsystem2|Subsystem1|Subsystem2|Subsystem3|
 |----------|----------|----------|----------|
-|Spatial|||
-|Data||||
-|material|||
+|Spatial|YES|NO|NO|
+|Data|YES|YES|NO|
+|material|YES|NO|NO|
 
 
 Subsystem3|subsystem1|subsystem2|subsystem3|
 |----------|----------|----------|----------|
-|Spatial||||
-|Data||||
-|Material||||
+|Spatial|YES|NO|NO|
+|Data|NO|NO|NO|
+|Material|NO|NO|NO|
 
 
 |Subsystem4|subsystem1|subsystem2|subsystem3|
 |----------|----------|----------|----------|
-|Spatial||||
-|Data||||
-|Material||||
+|Spatial|YES|NO|NO|
+|Data|YES|NO|NO|
+|Material|YES|NO|NO|
 
 
 
