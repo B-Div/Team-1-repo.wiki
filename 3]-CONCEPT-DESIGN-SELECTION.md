@@ -33,7 +33,7 @@
 |cost|2|+|Datum|+|+|
 |score(+)| |5| |10|12|
 |score(-)| |11| |10|10|
-|total| |-6|0| |2|
+|total| |-6| |0|2|
                  Table 1: JUSTIFICATION FOR THE SCORE GIVEN    
 |DESIGN NO.|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR THE SCORE|
 |----------|---------|---------------|---------------------------|
