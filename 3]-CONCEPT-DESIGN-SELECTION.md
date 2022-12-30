@@ -26,11 +26,11 @@
 # DESIGNS SHOWN IN FIGURES# 
 |DESIGN OBJECTIVES|WEIGHTS|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
 |-----------------|-------|--------|--------|--------|--------|
-|safety|7|-|-|datum|-|
-|space|4|0|0|datum|++|
-|installation|3|+|-|datum|-|
-|maintenance|4|-|+|datum|+|
-|cost|2|+|+|datum|+|
+|safety|7|-|Datum|-|-|
+|space|4|0|Datum|0|++|
+|installation|3|+|Datum|-|-|
+|maintenance|4|-|Datum|+|+|
+|cost|2|+|Datum|+|+|
 |score(+)| |5|10| |12|
 |score(-)| |11|10| |10|
 |total| |-6|0| |2|
