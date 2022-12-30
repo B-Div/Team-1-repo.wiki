@@ -83,8 +83,7 @@ _Step 1: Prepare a list of design functions_
 Sl.No | Functions
 -- | --
 01 | Label the Bottle.
-02 | Sticker the bottle .
-03 | indicate that process has been completed to the user
+02 | indicate that process has been completed to the user
 04 | Detect the level of liquid in the bottle
 05 | Detect the bottle
 06 | Hold Bottle
