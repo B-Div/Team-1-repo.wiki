@@ -1,3 +1,10 @@
+# 4.1 FUNCTION CLUSTERING
+
+![Screenshot_20221230_072846](https://user-images.githubusercontent.com/120178488/210027153-67b70249-5a83-4fb3-8ee3-b378a3f12833.png)
+
+
+# 4.2 SUBSYSTEM LIST
+
 |Sl no|Subsystem|
 |------|--------|
 |1|Handelling bottle|
