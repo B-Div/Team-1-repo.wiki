@@ -8,17 +8,18 @@ _1.PROBLEM DEFINATION_
 
 |Sl.No| Questions | Answers | Objective | Function | Constraint|
 |-----|-----------|---------|-----------|----------|-----------|
-|1 | Hi sir, how may I   help you? | I want a sticker   labelling machine | Yes |   |  
-|2 | What is the size do   you want of the machine?| It should be   2*2*2 |   |   | Yes
-|3 | It should be  automatic or manual? | It would be better if   semiautomatic | Yes |  |  
+|1 | How may I   help you? | I want a sticker   labelling machine | Yes |   |  
+|2 | What is the size do   you want of the machine?| It should be   2ft,2ft,2ft |   |   | Yes
+|3 | It should be automatic, semiautomatic or manual? | It would be better if   semiautomatic | Yes | |  
 |4 | What is the budget of   that machine? | It should be below   Rs.3000/- |   |   | Yes
-|5 | It should run on   electricity or battery? | Both Electricity and   battery. | Yes |   |  
-|6 |What should be the size of the bottle used? |One liter Bisleri bottle |||Yes|
+|5 | It should run on   electricity or battery? | Both | Yes |   |  
+|6 |What should be the size of the bottle? |One litre mineral bottle |||Yes|
 |7 | How many stickers   should the machine label per minute? | At least 3 it should   label |   | Yes |  
 |8 | What is the size of   the sticker should the machine print on the Bottle? | It should be   150mm*50mm |   |   | Yes
 |9 | Machine should be portable or fixed? | It would better, If portable | Yes |   |  
-|10 | What should be the   color of the machine? | Red | Yes |   |  
+|10 | What should be the   color of the machine? | Red | |   |Yes|  
 |11 | Sir, do want any extra features in same cost? | Yes, it would be better if music or something could be there |   | Yes |  
+|12| What should be the weight of the machine| It should be easy to carry and transportable|||Yes|
 
 # 1.2 Basic Survey and requirements
 
@@ -45,8 +46,7 @@ Sl.No | Objectives
 -- | --
 01 | Machine should be Semi-automatic.
 02 | Machine should be portable.
-03 | Machine should be hygienic.
-04 | Machine should be User-friendly.
+03 | Machine should be User-friendly.
 
 **Problem definition version 1.1: -**
 
@@ -82,8 +82,8 @@ _Step 1: Prepare a list of design functions_
 
 Sl.No | Functions
 -- | --
-01 | Cap the Bottle.
-02 | Capping is done clean and tightly to ensure safety.
+01 | Label the Bottle.
+02 | Sticker the bottle .
 03 | indicate that process has been completed to the user
 04 | Detect the level of liquid in the bottle
 05 | Detect the bottle
