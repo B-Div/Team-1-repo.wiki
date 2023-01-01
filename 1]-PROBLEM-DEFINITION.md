@@ -1,17 +1,17 @@
-# Sticker labeling machine 
+# Sticker labelling machine 
 # NEED STATEMENT:
-A soft drink company needs a Sticker labelling machine for labeling the bottle's    
+A soft drink company needs a Sticker labelling machine for labelling the bottle's    
 
                      Table 1: Questions and answers
 
-_1.PROBLEM DEFINATION_
+_1.PROBLEM DEFINITION_
 
-|Sl.No| Questions | Answers | Objective | Function | Constraint|
+|SL.No| Questions | Answers | Objective | Function | Constraint|
 |-----|-----------|---------|-----------|----------|-----------|
 |1 | How may I   help you? | I want a sticker   labelling machine | Yes |   |  
 |2 | What is the size do   you want of the machine?| It should be   2ft,2ft,2ft |   |   | Yes
 |3 | It should be automatic, semiautomatic or manual? | It would be better if   semiautomatic | Yes | |  
-|4 | What is the budget of   that machine? | It should be below   Rs.3000/- |   |   | Yes
+|4 | What is the budget of   that machine? | It Could be in rang of Rs.2500 to Rs.3000/- |   |   | Yes
 |5 | It should run on   electricity or battery? | Both | Yes |   |  
 |6 |What should be the size of the bottle? |One litre mineral bottle |||Yes|
 |7 | How many stickers   should the machine label per minute? | At least 3 it should   label |   | Yes |  
