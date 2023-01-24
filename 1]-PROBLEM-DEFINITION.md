@@ -1,6 +1,6 @@
 # Sticker labelling machine 
 # NEED STATEMENT:
-A soft drink company needs a Sticker labelling machine for labelling the bottle's    
+A soft drink company needs a Sticker labelling machine.    
 
                      Table 1: Questions and answers
 
@@ -13,13 +13,13 @@ _1.PROBLEM DEFINITION_
 |3 | It should be automatic, semiautomatic or manual? | It would be better if   semiautomatic | Yes | |  
 |4 | What is the budget of   that machine? | It Could be in rang of Rs.2500 to Rs.3000/- |   |   | Yes
 |5 | It should run on   electricity or battery? | Both | Yes |   |  
-|6 |What should be the size of the bottle? |One litre mineral bottle |||Yes|
+|6 |What should be the size of the bottle? |One liter mineral bottle |||Yes|
 |7 | How many stickers   should the machine label per minute? | At least 3 it should   label |   | Yes |  
 |8 | What is the size of   the sticker should the machine print on the Bottle? | It should be   150mm*50mm |   |   | Yes
 |9 | Machine should be portable or fixed? | It would better, If portable | Yes |   |  
 |10 | What should be the   color of the machine? | Red | |   |Yes|  
 |11 | Sir, do want any extra features in same cost? | Yes, it would be better if music or something could be there |   | Yes |  
-|12| What should be the weight of the machine| It should be easy to carry and transportable|||Yes|
+|12| What should be the weight of the machine| It should be portable |||Yes|
 
 # 1.2 Basic Survey and requirements
 
@@ -30,7 +30,7 @@ _Step 1: Prepare a list of design objectives_
 |Sl.No | Observation from Surveys | Requirements
 |------|--------------------------|-------------|
 |1. | Weight of Machine | It should be easy to carry and transportable|
-|2. | No of operations | The machine should work fine for at least 8 to 10 attempts|
+|2. | No of operations | The machine should work fine for at least 5 hours continues|
 |3. | Cost | Machine should be built with minimum budget|
 |4. | No of bottle to be labeled | The machine should label two bottles per minute|
 |5. | Materials to be used | Materials used to build, must be non-toxic and light weight|
