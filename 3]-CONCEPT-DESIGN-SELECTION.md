@@ -11,7 +11,7 @@
 ![](https://github.com/B-Div/Team-1-repo/blob/main/Screenshot_20221228_211956.png)
 
 ## CONCEPT DESIGN 2:
-![](https://github.com/B-Div/Team-1-repo/blob/main/Screenshot_20221228_211238.png)
+![WhatsApp Image 2023-01-31 at 12 44 09](https://user-images.githubusercontent.com/120178488/215692318-5094214d-3247-49bb-9642-b68b11060d77.jpg)
 
 
 ## CONCEPT DESIGN 3:
@@ -59,4 +59,4 @@
 | |cost|3|less than others|
 # FINALIZED CONCEPT DESIGN NO:
 
-![](https://github.com/B-Div/Team-1-repo/blob/main/Screenshot_20221228_211238.png)
+![WhatsApp Image 2023-01-31 at 12 44 09](https://user-images.githubusercontent.com/120178488/215692318-5094214d-3247-49bb-9642-b68b11060d77.jpg)
