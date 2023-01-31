@@ -9,7 +9,7 @@ _1.PROBLEM DEFINITION_
 |SL.No| Questions | Answers | Objective | Function | Constraint|
 |-----|-----------|---------|-----------|----------|-----------|
 |1 | How may I   help you? | I want a sticker   labelling machine | Yes |   |  
-|2 | What is the size do   you want of the machine?| It should be   2ft,2ft,2ft |   |   | Yes
+|2 | What is the size do   you want of the machine?| It should be   1.5 cubic feet |   |   | Yes
 |3 | It should be automatic, semiautomatic or manual? | It would be better if   semiautomatic | Yes | |  
 |4 | What is the budget of   that machine? | It Could be in rang of Rs.2500 to Rs.3000/- |   |   | Yes
 |5 | It should run on   electricity or battery? | Both | Yes |   |  
@@ -18,8 +18,8 @@ _1.PROBLEM DEFINITION_
 |8 | What is the size of   the sticker should the machine print on the Bottle? | It should be   150mm*50mm |   |   | Yes
 |9 | Machine should be portable or fixed? | It would better, If portable | Yes |   |  
 |10 | What should be the   color of the machine? | Red | |   |Yes|  
-|11 | Sir, do want any extra features in same cost? | Yes, it would be better if music or something could be there |   | Yes |  
-|12| What should be the weight of the machine| It should be portable |||Yes|
+|11| What should be the weight of the machine| It should be portable |||Yes|
+|12| Which material should be used |non toxic material|||Yes|
 
 # 1.2 Basic Survey and requirements
 
@@ -30,9 +30,9 @@ _Step 1: Prepare a list of design objectives_
 |Sl.No | Observation from Surveys | Requirements
 |------|--------------------------|-------------|
 |1. | Weight of Machine | It should be easy to carry and transportable|
-|2. | No of operations | The machine should work fine for at least 5 hours continues|
+|2. | No of operations | The machine should work fine for at least 4 hours continues|
 |3. | Cost | Machine should be built with minimum budget|
-|4. | No of bottle to be labeled | The machine should label two bottles per minute|
+|4. | No of bottle to be labeled | The machine should label three bottles per minute|
 |5. | Materials to be used | Materials used to build, must be non-toxic and light weight|
 
 # 1.3  Identifying Client's Objectives
@@ -62,13 +62,12 @@ _Step 1: Prepare a list of design constraints_
 Sl.No | Constraints
 -- | --
 01 | Machine should be less weighted.
-02 | Dimensions 2 cubic ft
-03 | Machine should fix at least three stickers should be labeled per minute.
+02 | Dimensions 1.5 cubic ft
+03 | Machine should label least three stickers per minute.
 04 | Machine should label one bottle at a time.
 05 | The machine should work for 4 HRS continuously.
-06 | Machine should be durable for 8 to 10 uses.
-07 | It must be made up of non-toxic material.
-08 | Cost of the machine should be within Rs-3000
+06 | It must be made up of non-toxic material.
+07 | Cost of the machine should be within Rs-3000
 
 **Problem definition version 1.2: -**
 
@@ -82,11 +81,10 @@ _Step 1: Prepare a list of design functions_
 
 Sl.No | Functions
 -- | --
-01 | Label the Bottle.
-02 | indicate that process has been completed to the user
-04 | Detect the level of liquid in the bottle
-05 | Detect the bottle
-06 | Hold Bottle
+01 | Detect the Bottle.
+02 | Label the bottle.
+03 | indicate that process has been completed to the user
+
 
 **Problem definition version 1.3: -**
 Design a semi-automatic labeling machine, which is able to do accurate and hygienic labeling process, it should be portable and user-friendly. Machine must not exceed the volume of 2 cubic feet, should be able to cap at least three bottles per minute, budget to build should not exceed Rs. 3000 and it should work for 4 hours continuously. Machine should indicate the user after capping process is completed 
