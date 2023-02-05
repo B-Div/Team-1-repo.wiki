@@ -7,8 +7,9 @@
 |Front view||
 
 ## MODEL
-30664.jpeg)
+
+
 
 ## SPRINT 2
 ### CIRCUIT SIMULATION
-![Screenshot_20230117_200141](https://user-images.githubusercontent.com/120178454/212935031-f122f6b5-66ca-4b0e-b7b0-d197f40cdb02.png)
+![Screenshot_20230204_163610](https://user-images.githubusercontent.com/120178488/216816203-d0c4028d-3493-4f03-ae29-6e5b2282bb47.png)
