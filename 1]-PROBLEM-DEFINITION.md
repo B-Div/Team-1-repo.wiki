@@ -1,6 +1,6 @@
 # Sticker labelling machine 
 # NEED STATEMENT:
-A company needs a automatic Sticker labelling machine to label the bottles.    
+A pharmaceutical company needs a automatic Sticker labelling machine to label the tonic bottles.    
 
                      Table 1: Questions and answers
 
