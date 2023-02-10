@@ -87,6 +87,6 @@ Sl.No | Functions
 
 
 **Problem definition version 1.3: -**
-Design a semi-automatic labeling machine, which is able to do accurate and hygienic labeling process, it should be portable and user-friendly. Machine must not exceed the volume of 2 cubic feet, should be able to cap at least three bottles per minute, budget to build should not exceed Rs. 3000 and it should work for 4 hours continuously. Machine should indicate the user after capping process is completed.
+Design a semi-automatic labeling machine, which is able to do accurate and hygienic labeling process, it should be portable and user-friendly. Machine must not exceed the volume of 2 cubic feet, should be able to label at least three bottles per minute, budget to build should not exceed Rs. 3000 and it should work for 4 hours continuously. Machine should indicate the user after labeling process is completed.
 
 
