@@ -3,7 +3,6 @@ MENTOR:
 ![](https://github.com/Sushant-2003/Sushant/blob/main/Screenshot_20221225_194708.png)
 # NIRANJAN. PATTAR
 
-# NIRANJAN. PATTAR
 
 
 
