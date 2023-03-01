@@ -8,16 +8,16 @@ _1.PROBLEM DEFINITION_
 
 |SL.No| Questions | Answers | Objective | Function | Constraint|
 |-----|-----------|---------|-----------|----------|-----------|
-|1 | How may I   help you? | I want a sticker labelling nexus | Yes |   |  
+|1 | How may I help you? | I want a sticker labelling nexus | Yes |   |  
 |2 | What is the size do you want of the machine?| It should be 1.5 cubic feet |   |   | Yes
 |3 | It should be automatic, semiautomatic or manual? | It would be better if semiautomatic | Yes | |  
-|4 | What is the budget of that machine? | It Could be in rang of Rs.2500 to Rs.3000/- |   |   | Yes
+|4 | What is the budget of that machine? | It Could be in range of Rs.2500 to Rs.3000/- |   |   | Yes
 |5 | It should run on electricity or battery? | Both | Yes |   |  
-|6 | What should be the size of the bottle? |One liter mineral bottle |||Yes|
+|6 | What should be the size of the bottle? |One litre mineral bottle |||Yes|
 |7 | How many stickers should the machine label per minute? | At least 3 it should label |   | Yes |  
 |8 | What is the size of the sticker should the machine print on the Bottle? | It should be 150mm*50mm |   |   | Yes
 |9 | Machine should be portable or fixed? | It would better, If portable | Yes |   |  
-|10 | What should be the color of the machine? | Red | |   |Yes|  
+|10 | What should be the colour of the machine? | grey| |   |Yes|  
 |11 | What should be the weight of the machine| It should be portable |||Yes|
 |12 | Which material should be used |non toxic material|||Yes|
 
@@ -51,7 +51,7 @@ Sl.No | Objectives
 **Problem definition version 1.1: -**
 
 Design a semi-automatic labelling machine, which is able to do accurate and 
-hygienic labelling process, it should be portable and user-friendly
+hygienic labelling process, it should be portable and user-friendly.
 
 # 1.4 Identifying Constraints
 
@@ -63,14 +63,14 @@ Sl.No | Constraints
 -- | --
 01 | Machine should be less weighted.
 02 | Dimensions 1.5 cubic ft.
-03 | Machine should label least three stickers per minute.
+03 | Machine should label at least three stickers per minute.
 04 | Machine should label one bottle at a time.
 05 | It must be made up of non-toxic material.
 06 | Cost of the machine should be within Rs-3000.
 
 **Problem definition version 1.2: -**
 
-Design a semi-automatic labeling machine, which is able to do accurate and hygienic capping process, it should be portable and user friendly. Machine must not exceed the volume of 2 cubic feet's, should be able to label at least three bottles per minute, budget to build should not exceed Rs. 3000.
+Design a semi-automatic labeling machine, which is able to do accurate and hygienic lebelling process, it should be portable and user friendly. Machine must not exceed the volume of 2 cubic feet's, should be able to label at least three bottles per minute, budget to build should not exceed Rs 3000.
 
 # Establish Functions
 
@@ -82,10 +82,10 @@ Sl.No | Functions
 -- | --
 01 | Detect the Bottle.
 02 | Label the bottle.
-03 | indicate that process has been completed to the user.
+03 | Indicate that process has been completed to the user.
 
 
 **Problem definition version 1.3: -**
-Design a semi-automatic labeling machine, which is able to do accurate and hygienic labeling process, it should be portable and user-friendly. Machine must not exceed the volume of 2 cubic feet, should be able to label at least three bottles per minute, budget to build should not exceed Rs. 3000 and it should work for 4 hours continuously. Machine should indicate the user after labeling process is completed.
+Design a semi-automatic labeling machine, which is able to do accurate and hygienic labeling process, it should be portable and user-friendly. Machine must not exceed the volume of 2 cubic feet, should be able to label at least three bottles per minute, budget to build should not exceed Rs. 3000 and it should work for 4 hours continously. Machine should indicate the user after labeling process is completed.
 
 
