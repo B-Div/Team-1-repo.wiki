@@ -9,7 +9,7 @@
 |------|----| --
 |1.| Sticker labelling Machine |Machine should Start.
 |2.| |Bottle should place on the machine.
-|3.| |It should move to   label.
+|3.| |It should move to label.
 |4.| | Bottle holder.
 |5.| | It should label the   bottle.
 |6.| |Sense the bottle.
@@ -39,15 +39,13 @@
 
 Serial   No. | Subfunctions |       | Means 1 | Means 2 | Means 3 | Means 4
 -- | -- | -- | -- | -- | -- | --
-1 | SENSE BOTTEL |                     | Infrared senser | Proximity senser | Ultrasonic senser | Photoelectric Senser
+1 | SENSE BOTTLE |                     | Infrared sensor | Proximity sensor | Ultrasonic sensor | Photoelectric Sensor
 2 | BOTTLE MOVEMENT |                  | Roller Conveyer | Pneumatic Conveyer | Chute Conveyer | Conveyer belt
 3 | LABELLING STICKER |                | By Robotic arm | Slider | Automatic |  
 4 | BOTTLE HOLDER |                    | Edge clamping | Gripper belt | Robotic Clamp | Mechanical Holder
 5 | STICKER BASE |                     | Rotating Disk | Linkage Mechanism | Rotating cylinder | Cam mechanism
 6 | PROCESS COMPLETION INDICATOR |     | Buzzer | LCD screen pay | LED indicator | Speaker
 7 | MACHINE ON//OFF |                  | Switch | Remote | Command |  
-8 | DETECT THE BOTTLE LEVEL |          | Mechanical Display | Sensor | Speaker |  
-9 | IT SHOULD LABLE BOTTLE |           | Detection |   |   |  
 
 
 
