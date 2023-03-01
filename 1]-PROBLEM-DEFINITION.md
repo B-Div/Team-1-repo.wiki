@@ -17,9 +17,10 @@ _1.PROBLEM DEFINITION_
 |7 | How many stickers should the machine label per minute? | At least 3 it should label |   | Yes |  
 |8 | What is the size of the sticker should the machine print on the Bottle? | It should be 150mm*50mm |   |   | Yes
 |9 | Machine should be portable or fixed? | It would better, If portable | Yes |   |  
-|10 | What should be the colour of the machine? | grey| |   |Yes|  
-|11 | What should be the weight of the machine| It should be portable |||Yes|
-|12 | Which material should be used |non toxic material|||Yes|
+|10| What should be the colour of the machine? | grey| |   |Yes| 
+|11| Wheather it will sense the bottle?|yes it will|   |yes|    |
+|12 | What should be the weight of the machine| It should be portable |||Yes|
+|13| Which material should be used |non toxic material|||Yes|
 
 # 1.2 Basic Survey and requirements
 
