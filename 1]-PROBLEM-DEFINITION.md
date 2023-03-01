@@ -1,6 +1,6 @@
-# Sticker labelling nexus. 
+# Sticker labelling Nexus. 
 # NEED STATEMENT:
-A pharmaceutical company needs a automatic Sticker labelling machine to label the tonic bottles.    
+A pharmaceutical company needs a automatic Sticker labelling nexus to label the tonic bottles.    
 
                      Table 1: Questions and answers
 
@@ -8,7 +8,7 @@ _1.PROBLEM DEFINITION_
 
 |SL.No| Questions | Answers | Objective | Function | Constraint|
 |-----|-----------|---------|-----------|----------|-----------|
-|1 | How may I   help you? | I want a sticker labelling machine | Yes |   |  
+|1 | How may I   help you? | I want a sticker labelling nexus | Yes |   |  
 |2 | What is the size do you want of the machine?| It should be 1.5 cubic feet |   |   | Yes
 |3 | It should be automatic, semiautomatic or manual? | It would be better if semiautomatic | Yes | |  
 |4 | What is the budget of that machine? | It Could be in rang of Rs.2500 to Rs.3000/- |   |   | Yes
