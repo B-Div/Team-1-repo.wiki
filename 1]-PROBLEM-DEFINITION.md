@@ -1,4 +1,4 @@
-# Sticker labelling machine 
+# Sticker labelling nexus. 
 # NEED STATEMENT:
 A pharmaceutical company needs a automatic Sticker labelling machine to label the tonic bottles.    
 
