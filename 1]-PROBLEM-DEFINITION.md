@@ -65,13 +65,12 @@ Sl.No | Constraints
 02 | Dimensions 1.5 cubic ft.
 03 | Machine should label least three stickers per minute.
 04 | Machine should label one bottle at a time.
-05 | The machine should work for 4 HRS continuously.
-06 | It must be made up of non-toxic material.
-07 | Cost of the machine should be within Rs-3000.
+05 | It must be made up of non-toxic material.
+06 | Cost of the machine should be within Rs-3000.
 
 **Problem definition version 1.2: -**
 
-Design a semi-automatic labeling machine, which is able to do accurate and hygienic capping process, it should be portable and user friendly. Machine must not exceed the volume of 2 cubic feet's, should be able to label at least three bottles per minute, budget to build should not exceed Rs. 3000 and it should work for 4 hours continuously.
+Design a semi-automatic labeling machine, which is able to do accurate and hygienic capping process, it should be portable and user friendly. Machine must not exceed the volume of 2 cubic feet's, should be able to label at least three bottles per minute, budget to build should not exceed Rs. 3000.
 
 # Establish Functions
 
