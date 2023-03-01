@@ -30,10 +30,10 @@
 
 # 2.3 Subsystem identifying
 
-1. Bottle Handling Unit
-2. Sticker Handling Unit
-3. Interface Unit
-4. Casing
+1. Bottle Handling Unit.
+2. Sticker Handling Unit.
+3. Interface Unit.
+
 
 # 2.4 Establishing Means –Morphological Chart
 
