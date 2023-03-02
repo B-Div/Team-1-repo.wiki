@@ -1,4 +1,4 @@
-# Sticker labelling Nexus. 
+# Sticker labelling. 
 # NEED STATEMENT:
 A pharmaceutical company needs a automatic Sticker labelling nexus to label the tonic bottles.    
 
