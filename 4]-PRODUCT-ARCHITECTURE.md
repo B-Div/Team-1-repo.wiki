@@ -7,10 +7,10 @@
 
 |Sl no|Subsystem|
 |------|--------|
-|1|Handelling bottle|
-|2|Handeeling sticker Unit|
+|1|Handling bottle|
+|2|Handling sticker Unit|
 |3|Indication Unit|
-|4|Cassing UNit|
+|4|Cassing unit|
 
 
 
