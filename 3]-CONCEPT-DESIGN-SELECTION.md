@@ -1,11 +1,11 @@
                      Table 1: ASSIGN WEIGHTS OF THE OBJECTIVES TASK 
-|objectives |weights|
+|Objectives |Weights|
 |-----------|-------|
 |Safety|7|
 |Space|4|
-|installation|3|
-|maintenance|4|
-|cost|2|
+|Installation|3|
+|Maintenance|4|
+|Cost|2|
 ## CONCEPT DESIGN 1:
 
 ![](https://github.com/B-Div/Team-1-repo/blob/main/Screenshot_20221228_211956.png)
@@ -26,37 +26,37 @@
 # DESIGNS SHOWN IN FIGURES# 
 |DESIGN OBJECTIVES|WEIGHTS|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
 |-----------------|-------|--------|--------|--------|--------|
-|safety|7|-|Datum|-|-|
-|space|4|0|Datum|0|++|
-|installation|3|+|Datum|-|-|
-|maintenance|4|-|Datum|+|+|
-|cost|2|+|Datum|+|+|
-|score(+)| |5| |10|12|
-|score(-)| |11| |10|10|
-|total| |-6| |0|2|
+|Safety|7|-|Datum|-|-|
+|Space|4|0|Datum|0|++|
+|Installation|3|+|Datum|-|-|
+|Maintenance|4|-|Datum|+|+|
+|Cost|2|+|Datum|+|+|
+|Score(+)| |5| |10|12|
+|Score(-)| |11| |10|10|
+|Total| |-6| |0|2|
                  Table 1: JUSTIFICATION FOR THE SCORE GIVEN    
 |DESIGN NO.|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR THE SCORE|
 |----------|---------|---------------|---------------------------|
-|DESIGN 1|Safety|5 |less safety |
-| |ease of use|-2 |manual work needed |
-| |Space|4|occupies less space |
-| |use of standard parts| -7|low quality parts|
-| |cost|3|less price |
-|DESIGN 2|Safety|7 |safety |
-| |ease of use|2|human work is less|
-| |Space|-6|more space|
-| |use of standard parts|5|high quality parts|
-| |cost|2 |not exceed budget|
-|DESIGN 3|Safety|7|very safety|
-| |ease of use|4|human work is less|
-| |Space|-6| occupies more space|
-| |use of standard parts|2|used quality parts|
-| |cost|-2|exceeds budget|
-|DESIGN 4|Safety|6|more safety|
-| |ease of use|-4|manual work is more|
-| |Space|0|not more then others|
-| |use of standard parts| -1|less quality|
-| |cost|3|less than others|
+|DESIGN 1|Safety|5 |Less Safety |
+| |Ease of use|-2 |Manual work needed |
+| |Space|4|Occupies less space |
+| |Use of standard parts| -7|Low quality parts|
+| |Cost|3|Less price |
+|DESIGN 2|Safety|7 |Safety |
+| |Ease of use|2|Human work is less|
+| |Space|-6|More space|
+| |Use of standard parts|5|High quality parts|
+| |Cost|2 |Not exceed budget|
+|DESIGN 3|Safety|7|Very safety|
+| |Ease of use|4|Human work is less|
+| |Space|-6|Occupies more space|
+| |Use of standard parts|2|Used quality parts|
+| |Cost|-2|Exceeds budget|
+|DESIGN 4|Safety|6|More safety|
+| |Ease of use|-4|Manual work is more|
+| |Space|0|Not more then others|
+| |Use of standard parts| -1|Less quality|
+| |Cost|3|Less than others|
 # FINALIZED CONCEPT DESIGN NO:
 
 ![WhatsApp Image 2023-01-31 at 12 44 09](https://user-images.githubusercontent.com/120178488/215692318-5094214d-3247-49bb-9642-b68b11060d77.jpg)
