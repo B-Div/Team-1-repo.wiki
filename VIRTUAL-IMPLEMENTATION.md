@@ -3,14 +3,10 @@
 |VIEW|DESIGN|
 |----|------|
 |Top view|
-![Screenshot (1)](https://user-images.githubusercontent.com/120178525/222676376-1c454cf8-27eb-40e8-a67a-022384ff0fe6.png)
+![Screenshot (19)](https://user-images.githubusercontent.com/120178488/222676668-184835ef-5ce4-4372-8259-071c8c3f6e1a.png)
 |
-|back view|
-![Screenshot (3)](https://user-images.githubusercontent.com/120178525/222676589-646fee91-ce61-45d0-a062-8c2a89c532aa.png)
-|
-
-|Front view|![Screenshot (2)](https://user-images.githubusercontent.com/120178525/222676448-aa7e32fd-27ac-47fe-a147-f4f080bb4fac.png)
-|
+|back view||
+|Front view||
 
 ## MODEL
 
