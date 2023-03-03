@@ -3,7 +3,7 @@
 |VIEW|DESIGN|
 |----|------|
 |Top view||
-|Top view||
+|back view||
 |Front view||
 
 ## MODEL
