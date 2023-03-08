@@ -1,26 +1,25 @@
 # Sticker labelling. 
-# NEED STATEMENT:
-A Sun Pharmaceutical Industries Ltd company needs a automatic Sticker labelling machine to label the tonic bottles.    
-
+# NEED STATEMENT:    
+A sun pharmaceutical company needs a automatic sticker labelling machine to label the tonic bottles.
                      Table 1: Questions and answers
 
 _1.PROBLEM DEFINITION_
 
-|SL.No| Questions | Answers | Objective | Function | Constraint|
+|Sl.No| Questions | Answers | Objective | Function | Constraint|
 |-----|-----------|---------|-----------|----------|-----------|
 |1 | How may I help you? | I want a sticker labelling machine |Yes|   |   |
 |2 | What is the expected size of the machine?| It should be 1.5 cubic feet |   |   | Yes|
 |3 | Which type of device you want? (automatic, semiautomatic or manual)| Semiautomatic |Yes|   |   | 
 |4 | What should be the maximum price of the machine? | It should be the in range of Rs.2500 to Rs.3000 |   |   |Yes|
 |5 | What is the source of energy? | Electricity |   |   |Yes|
-|6 | What should be the size of the tonic bottle to be stickerd? | 250 ml tonic bottle |   |   |Yes|
+|6 | What should be the size of the tonic bottle to be stickered? | 250 ml tonic bottle |   |   |Yes|
 |7 | How many stickers should the machine label per minute? | At least 3 it should label |   |Yes|   | 
 |8 | What is the size of the sticker? | It should be 150mm*50mm |   |   |Yes|
 |9 | How many stickers should be dispenced from the sticker roller? | One |   |Yes|   |
 |10| What other features are you expected? |It should indicate the completion of labelling process|   |Yes|   |
 |11| Wheather it will sense the bottle?|yes it will|   |Yes|    |
 |12| What should be the weight of the machine| It should be portable |   |   |Yes|
-
+|13| Should the machine to be User-friendly|Yse |Yes|||
 
 # 1.2 Basic Survey and requirements
 
