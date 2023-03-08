@@ -10,7 +10,7 @@
 |1|Handling bottle|
 |2|Handling sticker Unit|
 |3|Indication Unit|
-|4|Cassing unit|
+|4|Casing unit|
 
 
 
