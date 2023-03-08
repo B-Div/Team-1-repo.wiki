@@ -1,21 +1,12 @@
 ## VIRTUAL IMPLEMENTATION 
 ### SPRINT 1
-|VIEW|DESIGN|
-|----|------|
-|Top view|
+|
+![WhatsApp Image 2023-03-08 at 10 29 51](https://user-images.githubusercontent.com/120178488/223624364-72d6b7bc-f3e2-4dde-b261-99857040aef4.jpg)
+|
+### SPRINT 2
 ![Screenshot (1)](https://user-images.githubusercontent.com/120178525/222697853-13efe924-a1b2-4205-bf85-d916de89bd8b.png)
 |
-|Back view|
-![Screenshot (3)](https://user-images.githubusercontent.com/120178525/222698005-545ceb8f-2720-4f1b-a653-e7b0034cb18a.png)
-|
-|Front view|
-![Screenshot (2)](https://user-images.githubusercontent.com/120178525/222697934-d06f614d-3a16-4ba2-bfad-185e71f8d93c.png)
-|
+### SPRINT 3
 
-## MODEL
-
-
-
-## SPRINT 2
 ### CIRCUIT SIMULATION
 ![Screenshot_20230204_163610](https://user-images.githubusercontent.com/120178488/216816203-d0c4028d-3493-4f03-ae29-6e5b2282bb47.png)
