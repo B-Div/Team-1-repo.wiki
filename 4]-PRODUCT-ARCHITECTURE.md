@@ -36,11 +36,7 @@ Subsystem3|subsystem1|subsystem2|subsystem3|
 |Material|NO|NO|NO|
 
 
-|Subsystem4|subsystem1|subsystem2|subsystem3|
-|----------|----------|----------|----------|
-|Spatial|YES|NO|NO|
-|Data|YES|NO|NO|
-|Material|YES|NO|NO|
+
 
 
 
