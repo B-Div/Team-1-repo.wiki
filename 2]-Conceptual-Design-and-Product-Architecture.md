@@ -13,12 +13,13 @@
 |4.| | Bottle holder.
 |5.| | It should label the   bottle.
 |6.| |Sense the bottle.
-|7.| |  Detect the liquid   level.
+|7.| | Labelling Sticker.
 |8.| | Bottle movement.
 |9.| | Release the bottle   after labelling.
 |10.| |Process completion   indicator.
 |11.| | Sticker Base.
-|12.| | Labelling Sticker.
+|12 | |Pick the bottle.
+|13 | |Dispense of the sticker. 
 
 
 # 2.2 Function tree
@@ -32,7 +33,7 @@
 
 1. Bottle Handling Unit.
 2. Sticker Handling Unit.
-3. Interface Unit.
+3. Indication Unit.
 
 
 # 2.4 Establishing Means –Morphological Chart
