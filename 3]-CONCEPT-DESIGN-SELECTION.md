@@ -32,8 +32,8 @@
 |Maintenance|4|-|Datum|+|+|
 |Cost|2|+|Datum|+|+|
 |Score(+)| |5| |10|12|
-|Score(-)| |11| |10|10|
-|Total| |-6| |0|2|
+|Score(-)| |11| |10|08|
+|Total| |-6| |0|-2|
                  Table 1: JUSTIFICATION FOR THE SCORE GIVEN    
 |DESIGN NO.|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR THE SCORE|
 |----------|---------|---------------|---------------------------|
