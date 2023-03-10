@@ -11,6 +11,7 @@
 ![](https://github.com/B-Div/Team-1-repo/blob/main/Screenshot_20221228_211956.png)
 
 ## CONCEPT DESIGN 2:
+<img width="231" alt="image" src="https://user-images.githubusercontent.com/120178525/224221586-dc84d9dd-1bf0-40ce-88bb-b5f45d65ccba.png">
 
 
 
@@ -58,5 +59,4 @@
 | |Use of standard parts| -1|Less quality|
 | |Cost|3|Less than others|
 # FINALIZED CONCEPT DESIGN NO:
-
-![WhatsApp Image 2023-01-31 at 12 44 09](https://user-images.githubusercontent.com/120178488/215692318-5094214d-3247-49bb-9642-b68b11060d77.jpg)
+<img width="231" alt="image" src="https://user-images.githubusercontent.com/120178525/224221659-efbbb12b-6de3-422f-860a-a4f0d4d3e671.png">
