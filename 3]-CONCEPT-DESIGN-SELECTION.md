@@ -11,7 +11,7 @@
 ![](https://github.com/B-Div/Team-1-repo/blob/main/Screenshot_20221228_211956.png)
 
 ## CONCEPT DESIGN 2:
-![WhatsApp Image 2023-01-31 at 12 44 09](https://user-images.githubusercontent.com/120178488/215692318-5094214d-3247-49bb-9642-b68b11060d77.jpg)
+
 
 
 ## CONCEPT DESIGN 3:
@@ -32,8 +32,8 @@
 |Maintenance|4|-|Datum|+|+|
 |Cost|2|+|Datum|+|+|
 |Score(+)| |5| |10|12|
-|Score(-)| |11| |10|08|
-|Total| |-6| |0|-2|
+|Score(-)| |11| |10|10|
+|Total| |-6| |0|2|
                  Table 1: JUSTIFICATION FOR THE SCORE GIVEN    
 |DESIGN NO.|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR THE SCORE|
 |----------|---------|---------------|---------------------------|
