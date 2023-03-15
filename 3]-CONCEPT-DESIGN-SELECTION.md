@@ -27,14 +27,14 @@
 # DESIGNS SHOWN IN FIGURES# 
 |DESIGN OBJECTIVES|WEIGHTS|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
 |-----------------|-------|--------|--------|--------|--------|
-|Safety|7|-|Datum|-|-|
-|Space|4|0|Datum|0|++|
-|Installation|3|+|Datum|-|-|
-|Maintenance|4|-|Datum|+|+|
-|Cost|2|+|Datum|+|+|
-|Score(+)| |5| |10|12|
-|Score(-)| |11| |10|10|
-|Total| |-6| |0|2|
+|Safety|7|-|-|Datum|-|
+|Space|4|0|0|Datum|++|
+|Installation|3|+|-|Datum|-|
+|Maintenance|4|-|+|Datum|+|
+|Cost|2|+|+|Datum|+|
+|Score(+)| |5|10 ||9|
+|Score(-)| |11|10 ||10|
+|Total| |-6 |0| |-1|
                  Table 1: JUSTIFICATION FOR THE SCORE GIVEN    
 |DESIGN NO.|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR THE SCORE|
 |----------|---------|---------------|---------------------------|
